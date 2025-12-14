@@ -20,6 +20,7 @@ $result = mysqli_stmt_get_result($stmt);
     <div class="d-flex justify-content-between align-items-center mb-3">
         <h2>User List</h2>
         <a href="add.php" class="btn btn-primary">+ Add User</a>
+        <a href="add.php" class="btn btn-primary">+ Add  New User</a>
     </div>
 
     <div class="card shadow">
